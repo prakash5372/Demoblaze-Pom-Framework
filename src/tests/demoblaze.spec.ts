@@ -39,4 +39,16 @@ test('Verify that user can add a product to cart', async ({ page }) => {
     await page.waitForTimeout(2000);
 
 })
+test('Verify that user can add a product to cart 1', async ({ page }) => {
+   
+    let  homePage = new HomePage(page);
+   let uiHelpers = new UIHelpers(page);
+    let basePage = new BasePage(page);
+
+    await uiHelpers.navigateToUrl(process.env.URL!);
+    await homePage.clickMobile(demo.placeOrder);
+    await page.waitForTimeout(2000);
+
+})
+
 })
