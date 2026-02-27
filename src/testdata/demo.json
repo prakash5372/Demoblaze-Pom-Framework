@@ -1,0 +1,11 @@
+{
+  "url": "https://www.demoblaze.com/index.html",
+  "placeOrder": {
+    "name": "John Doe",
+    "country": "USA",
+    "city": "New York",
+    "card": "98456412544",
+    "month": "11",
+    "year": "2025"
+  }
+}
